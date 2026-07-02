@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for BAL CONF NEW'
+define service ZSD_BAL_CONF_NEW {
+  expose ZC_BAL_CONF_NEW;
+}

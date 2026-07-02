@@ -1,0 +1,29 @@
+managed implementation in class zbp_i_bal_conf_new unique;
+strict ( 2 );
+
+define behavior for ZI_BAL_CONF_NEW alias ZI_BAL_CONF_NEW_DOC
+with unmanaged save
+//persistent table <???>
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+
+  action ( features : instance ) ZPRINT parameter ZI_POSTDATE result [1] $self;
+   action ( features : instance ) ZSENDMAIL result [1] $self;
+
+  update;
+
+
+  field ( readonly ) Companycode, Customer;
+  mapping for zdb_bal_conf
+
+  {
+       Companycode = companycode;
+       Customer = customer;
+       postingdateee = postingdateee;
+       base64 = base64;
+       m_ind = m_ind;
+       send_mail = send_mail;
+  }
+}

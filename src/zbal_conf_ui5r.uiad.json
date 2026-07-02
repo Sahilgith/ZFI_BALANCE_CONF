@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Balance Confirmation Letter (Customer)"
+  },
+  "ui5AppDetails": {
+    "appId": "zbalconf"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_F3FEEAE0BF9E35FAEBB8CDBB5C235EEE8596B0C2_TM",
+    "semanticObject": "zbal_conf",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_F3FEEAE0BF9E35FAEBB8CDBB5C235EEE8596B0C2_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Balance Confirmation Letter (Customer)",
+        "icon": "sap-icon://email"
+      }
+    }
+  ]
+}

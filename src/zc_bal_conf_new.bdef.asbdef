@@ -1,0 +1,10 @@
+projection;
+strict ( 2 );
+
+define behavior for ZC_BAL_CONF_NEW
+{
+  use update;
+
+  use action ZPRINT;
+  use action ZSENDMAIL;
+}
